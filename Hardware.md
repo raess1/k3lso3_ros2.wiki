@@ -9,3 +9,7 @@ UP Xtreme Series is the first high performance, compact and expandable UP board,
 Combine the raw power of the UP Xtreme board with AI CORE X to boost your AI on the Edge solution. Meet the most complete product family of neural network accelerators for Edge devices. The expansion boards are available in MiniCard/mPCIe, M.2 2230 and M.2 2280. With just a few watts of power consumption, each chip delivers up to four trillion operations per second (TOPS) with a Neural Compute Engine capable of delivering up to one TOPS for the ultimate modern Edge solution.
 ![UP Xtreme with UP Vision Plus X ( 3x Myriad X) ](https://github.com/raess1/k3lso3_ros2/blob/master/misc/wiki_images/Up%20Xtreme%20with%20Vision.jpg?raw=true)
 
+## Vectornav vn-100 (IMU)
+The VN-100 is a miniature, high-performance Inertial Measurement Unit (IMU) and Attitude Heading Reference System (AHRS). Combining 3-axis accelerometers, gyros, and magnetometers, a barometric pressure sensor and a 32-bit processor, the VN-100 provides high-rate, calibrated IMU data and a real-time 3D attitude solution that is continuous over the complete 360 degrees of motion. 
+![Vectornav vn-100 (IMU)](https://github.com/raess1/k3lso3_ros2/blob/master/misc/wiki_images/20210525_124833.jpg?raw=true)
+
