@@ -16,4 +16,8 @@ The VN-100 is a miniature, high-performance Inertial Measurement Unit (IMU) and 
 ## Moteus r4.5 controller
 The moteus brushless controller turns a hobby brushless motor into a high performance servo actuator.  It integrates the necessary drive electronics, a high performance 32 bit microcontroller, an absolute magnetic encoder, and a high-speed data interface in a compact package.  Power and data are daisy chained for integration into multiple servo systems.
 
+## PEAK Pcan 
+K3lso has access to twelve (12) individual CAN FD channels, One channel for each motor. The PEAK Pcan Interfaces is mounted on the UP Xtreme i7C1-8565U. Onboard K3lso There are one PEAK Pcan CAN FD Interface for M.2 and two CAN interface for PCI Express Mini (PCIe). Each Interface has four CAN FD channels. 
+https://github.com/raess1/k3lso3_ros2/blob/master/misc/wiki_images/20210401_210523.jpg?raw=true
+
 
