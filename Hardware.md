@@ -13,3 +13,7 @@ Combine the raw power of the UP Xtreme board with AI CORE X to boost your AI on 
 The VN-100 is a miniature, high-performance Inertial Measurement Unit (IMU) and Attitude Heading Reference System (AHRS). Combining 3-axis accelerometers, gyros, and magnetometers, a barometric pressure sensor and a 32-bit processor, the VN-100 provides high-rate, calibrated IMU data and a real-time 3D attitude solution that is continuous over the complete 360 degrees of motion. 
 ![Vectornav vn-100 (IMU)](https://github.com/raess1/k3lso3_ros2/blob/master/misc/wiki_images/20210525_124833.jpg?raw=true)
 
+## Moteus r4.5 controller
+The moteus brushless controller turns a hobby brushless motor into a high performance servo actuator.  It integrates the necessary drive electronics, a high performance 32 bit microcontroller, an absolute magnetic encoder, and a high-speed data interface in a compact package.  Power and data are daisy chained for integration into multiple servo systems.
+
+
